@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kid Grammar Adventure</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body data-page="question">
+  <div class="container">
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">Aa</div>
+        <div>
+          <h1 id="levelTitle">Level</h1>
+          <p class="small" id="levelSubtitle">Choose the correct word 👇</p>
+        </div>
+      </div>
+
+      <div class="pill" id="progressPill">Question</div>
+    </header>
+
+    <main class="stage">
+      <div class="scene" id="sceneBox" aria-label="Story scene">
+        <noscript>
+          <p style="margin:0;padding:10px 12px;border:2px solid #fde68a;background:#fef3c7;border-radius:16px;font-weight:900;">
+            JavaScript is disabled — the question image and answers need JavaScript to load.
+          </p>
+        </noscript>
+      </div>
+
+      <section class="panel" aria-label="Question panel">
+        <p class="sentence" id="sentenceText">Loading...</p>
+
+        <div
+          class="options"
+          id="optionsWrap"
+          role="group"
+          aria-label="Answer options"
+        ></div>
+
+        <div class="feedback" id="feedback" aria-live="polite"></div>
+
+        <div class="actions">
+          <a class="btn secondary" href="../index.html">⬅ Levels</a>
+          <button class="btn" id="nextBtn" type="button" disabled>Next →</button>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>

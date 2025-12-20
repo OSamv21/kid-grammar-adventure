@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Level Result | Kid Grammar Adventure</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body data-page="result">
+  <div class="container">
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">Aa</div>
+        <div>
+          <h1 id="resultTitle">Result</h1>
+          <p class="small" id="resultSubtitle">You finished this adventure! ✨</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="stage">
+      <section class="panel center result-hero" aria-label="Result summary">
+
+        <!-- Soft glow background -->
+        <div class="result-glow" aria-hidden="true"></div>
+
+        <!-- Badge -->
+        <div class="result-badge" aria-hidden="true">
+          <div class="badge-ring"></div>
+          <div class="badge-icon">🏆</div>
+        </div>
+
+        <!-- Chart + Overlay -->
+        <div class="result-chart" aria-label="Score chart">
+          <canvas
+            id="donutCanvas"
+            width="280"
+            height="280"
+            aria-label="Result chart"
+            role="img"
+          ></canvas>
+
+          <div class="result-overlay" aria-live="polite">
+            <div class="overlay-title">Score</div>
+
+            <div class="overlay-line">
+              <span class="overlay-strong" id="correctNum">0</span>
+              <span class="overlay-muted">Correct</span>
+            </div>
+
+            <div class="overlay-line">
+              <span class="overlay-strong" id="wrongNum">0</span>
+              <span class="overlay-muted">Wrong</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stars (JS can "fill" them by adjusting opacity/class) -->
+        <div class="stars" aria-hidden="true">
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+        </div>
+
+        <!-- Actions -->
+        <div class="actions result-actions">
+          <button class="btn big" id="restartBtn" type="button">
+            🔄 Play Again
+          </button>
+
+          <a class="btn secondary big" href="../index.html">
+            ⬅ Back to Levels
+          </a>
+        </div>
+
+        <p class="result-tip">
+          Tip: Try again and beat your score! 🚀
+        </p>
+
+        <noscript>
+          <div style="margin-top:12px;padding:12px;border:2px solid #fde68a;background:#fef3c7;border-radius:16px;font-weight:900;">
+            JavaScript is disabled — results can’t load without JavaScript.
+          </div>
+        </noscript>
+
+      </section>
+    </main>
+
+  </div>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>
