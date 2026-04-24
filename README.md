@@ -17,5 +17,5 @@ Kid Grammar Adventure is an interactive, story-based educational website designe
 - JavaScript (Vanilla)
 
 ## Live Demo
-(https://osamv21.github.io/kid-grammar-adventure/)
+(https://omarsshakir.github.io/kid-grammar-adventure/)
 
